@@ -1,10 +1,10 @@
 module github.com/kenshaw/diskcache
 
-go 1.25.0
+go 1.26.0
 
 require (
-	github.com/gobwas/glob v0.2.3
-	github.com/tdewolff/minify/v2 v2.24.11
+	github.com/kenshaw/glob v0.2.0
+	github.com/tdewolff/minify/v2 v2.25.0
 )
 
-require github.com/tdewolff/parse/v2 v2.8.11 // indirect
+require github.com/tdewolff/parse/v2 v2.25.0 // indirect

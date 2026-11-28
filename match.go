@@ -7,7 +7,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/gobwas/glob"
+	"github.com/kenshaw/glob"
 )
 
 // Matcher is the shared interface for retrivieving a disk cache policy for
@@ -19,7 +19,7 @@ type Matcher interface {
 
 // SimpleMatcher handles matching caching policies to requests.
 type SimpleMatcher struct {
-	method          glob.Glob
+	method          *glob.Glob
 	host            *regexp.Regexp
 	hostSubexps     []string
 	path            *regexp.Regexp

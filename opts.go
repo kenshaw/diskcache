@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/gobwas/glob"
+	"github.com/kenshaw/glob"
 )
 
 // Option is a disk cache option.
